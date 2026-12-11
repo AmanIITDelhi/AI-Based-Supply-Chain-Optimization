@@ -1,0 +1,46 @@
+
+AI-BASED SUPPLY CHAIN OPTIMIZATION
+==================================
+
+PROJECT OVERVIEW
+----------------
+Machine Learning + Linear Programming
+
+MACHINE LEARNING PERFORMANCE
+----------------------------
+MAE: 6.52
+RMSE: 8.62
+R2 Score: 0.9883
+
+DEMAND FORECAST
+---------------
+Total Predicted Demand: 1402 units
+
+OPTIMIZATION RESULTS
+--------------------
+Minimum Transportation Cost: Rs. 5496.00
+
+WAREHOUSE SHIPMENT
+------------------
+W1    402.0
+W2    400.0
+W3    600.0
+
+STORE DEMAND
+------------
+S1    222.0
+S2    298.0
+S3    318.0
+S4    190.0
+S5    374.0
+
+VALIDATION
+----------
+All predicted store demand fulfilled.
+All warehouse capacities respected.
+Optimization solver successful.
+
+DATA DISCLAIMER
+---------------
+This project uses synthetic data for demonstration.
+Results are not validated on real-world operational data.
