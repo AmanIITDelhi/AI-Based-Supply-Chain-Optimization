@@ -53,9 +53,16 @@ The system predicts future retail store demand and uses optimization techniques 
 | W2 | 0 | 118 | 282 | 0 | 0 |
 | W3 | 0 | 0 | 36 | 190 | 374 |
 
-## Project Visualization
+## Project Visualizations
 
-![Optimal Supply Chain Allocation](ML_Supply_Chain_Allocation.png)
+### 1. Demand Forecast
+![Demand Forecast](Demand_Forecast.png)
+
+### 2. Actual vs Predicted Demand
+![Actual vs Predicted](Actual_vs_Predicted.png)
+
+### 3. Optimal Warehouse Allocation
+![Warehouse Allocation](Warehouse_Allocation_Heatmap.png)
 
 ## Key Learning Outcomes
 - Machine Learning-based demand forecasting
